@@ -72,6 +72,30 @@
   "opened": "2026-11-19T11:02:48Z"
  },
  {
+  "repo": "jmcnamara/libxlsxwriter",
+  "number": 535,
+  "title": "Release replaced worksheet page break arrays",
+  "url": "https://github.com/jmcnamara/libxlsxwriter/pull/535",
+  "merged": null,
+  "opened": "2026-11-29T00:26:31Z"
+ },
+ {
+  "repo": "libharu/libharu",
+  "number": 381,
+  "title": "Free saved graphics states when discarding a page",
+  "url": "https://github.com/libharu/libharu/pull/381",
+  "merged": null,
+  "opened": "2026-11-29T00:25:07Z"
+ },
+ {
+  "repo": "radareorg/r2env",
+  "number": 39,
+  "title": "Run install_name_tool only on macOS after Meson installs",
+  "url": "https://github.com/radareorg/r2env/pull/39",
+  "merged": null,
+  "opened": "2026-11-29T00:19:00Z"
+ },
+ {
   "repo": "Cmssmc-code/prime-adblock-firetv",
   "number": 8,
   "title": "Extract inflate playlist scanner for host-side split tests",
