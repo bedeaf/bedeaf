@@ -1,5 +1,13 @@
 [
  {
+  "repo": "jmcnamara/libxlsxwriter",
+  "number": 535,
+  "title": "Release replaced worksheet page break arrays",
+  "url": "https://github.com/jmcnamara/libxlsxwriter/pull/535",
+  "merged": "2026-12-03T00:59:33Z",
+  "opened": "2026-11-29T00:26:31Z"
+ },
+ {
   "repo": "radareorg/radare2",
   "number": 27519,
   "title": "Update the style check command in CONTRIBUTING.md",
@@ -70,14 +78,6 @@
   "url": "https://github.com/radareorg/radare2/pull/27518",
   "merged": "2026-11-19T11:31:33Z",
   "opened": "2026-11-19T11:02:48Z"
- },
- {
-  "repo": "jmcnamara/libxlsxwriter",
-  "number": 535,
-  "title": "Release replaced worksheet page break arrays",
-  "url": "https://github.com/jmcnamara/libxlsxwriter/pull/535",
-  "merged": null,
-  "opened": "2026-11-29T00:26:31Z"
  },
  {
   "repo": "libharu/libharu",
