@@ -90,7 +90,7 @@
  {
   "repo": "radareorg/radare2",
   "number": 27900,
-  "title": "Wait for slow HTTP replies instead of giving up after one second",
+  "title": "Re: Wait for slow HTTP replies instead of giving up after one second",
   "url": "https://github.com/radareorg/radare2/pull/27900",
   "merged": null,
   "opened": "2026-12-07T21:21:11Z"
