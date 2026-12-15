@@ -1,5 +1,13 @@
 [
  {
+  "repo": "radareorg/iaito",
+  "number": 321,
+  "title": "Free codemeta items after adding them to RCodeMeta",
+  "url": "https://github.com/radareorg/iaito/pull/321",
+  "merged": "2026-12-15T00:21:25Z",
+  "opened": "2026-11-21T18:36:37Z"
+ },
+ {
   "repo": "radareorg/r2env",
   "number": 39,
   "title": "Run install_name_tool only on macOS after Meson installs",
@@ -118,14 +126,6 @@
   "url": "https://github.com/Cmssmc-code/prime-adblock-firetv/pull/8",
   "merged": null,
   "opened": "2026-11-23T10:05:51Z"
- },
- {
-  "repo": "radareorg/iaito",
-  "number": 321,
-  "title": "Free codemeta items after adding them to RCodeMeta",
-  "url": "https://github.com/radareorg/iaito/pull/321",
-  "merged": null,
-  "opened": "2026-11-21T18:36:37Z"
  },
  {
   "repo": "yshui/picom",
