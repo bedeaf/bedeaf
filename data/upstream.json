@@ -1,5 +1,13 @@
 [
  {
+  "repo": "KaiserGcmn/voice-clone",
+  "number": 1,
+  "title": "More natural speech: training, breaths, rhythm, grouped sentences",
+  "url": "https://github.com/KaiserGcmn/voice-clone/pull/1",
+  "merged": "2026-12-15T07:30:14Z",
+  "opened": "2026-12-15T07:11:15Z"
+ },
+ {
   "repo": "radareorg/iaito",
   "number": 321,
   "title": "Free codemeta items after adding them to RCodeMeta",
