@@ -1,4 +1,4 @@
-# Mert Arı
+# Mert
 
 Computer engineering student in Eskişehir, Türkiye. I work on Linux internals and binary analysis: reversing with radare2 and Binary Ninja, and small tools in C and C++.
 
